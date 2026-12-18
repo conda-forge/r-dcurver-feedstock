@@ -3,7 +3,7 @@
 
 package:
   name: r-dcurver
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 963a0e9af1c250a7e43e386823cc2d793c467c91a686c30df8058319e97355fc
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
